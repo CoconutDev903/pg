@@ -1,8 +1,19 @@
 def dec_to_bin(cislo):
+    decimal = int(cislo)
+    binarni = ""
+    if decimal == 0:
+        binarni = "0"
+        return binarni
+    else:
+        while decimal > 0:
+            b = decimal % 2                  
+            binarni = str(b) + binarni 
+            decimal = decimal // 2  
+
+    return binarni
     # funkce prevede cislo na binarni reprezentaci (cislo muze byt str i int!!!)
     # 7 -> "111"
     # 5 -> "101"
-    return "0"
 
 
 def test_bin_to_dec():
